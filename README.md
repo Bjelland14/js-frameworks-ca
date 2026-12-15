@@ -1,27 +1,28 @@
-# JavaScript Frameworks Course Assignment
+# Online Shop – JavaScript Frameworks Course Assignment
+
+An online shop built with React, TypeScript and Vite for the Noroff JavaScript Frameworks course assignment.
+
+**Live site:** https://js-frameworks-ca-lloyd.netlify.app/
+
+![The product list, with search, sorting and discount badges](screenshots/products.webp)
 
 ## Description
 
-This project is an online shop built with React, TypeScript, and Vite.
+Users can browse products, search and sort them, view product details, add products to a shopping cart, adjust quantities, complete a checkout flow, and use a validated contact form.
 
-Users can browse products, search and sort products, view product details, add products to a shopping cart, adjust quantities, complete a checkout flow, and use a validated contact form.
+The application uses the Noroff Online Shop API to fetch product data, and React Context to share the cart across the whole app.
 
-The application uses the Noroff Online Shop API to fetch product data.
 ## Features
 
-- Product browsing
-- Product details
-- Search functionality
-- Sorting functionality
-- Shopping cart
-- Cart item count in header
-- Adjustable quantities
-- Remove items from cart
-- Cart total calculation
+- Product browsing and product details
+- Search and sorting
+- Shopping cart with item count in the header, adjustable quantities, item removal and a total
+- Cart saved in localStorage, so it stays after a page refresh
 - Toast notifications
 - Checkout success page
 - Contact form validation
 - Loading and error handling
+- Shareable product links that also work after a page refresh
 - Responsive design
 
 ## Built With
@@ -32,6 +33,7 @@ The application uses the Noroff Online Shop API to fetch product data.
 - React Router
 - CSS
 - Noroff Online Shop API
+- Netlify
 
 ## Getting Started
 
@@ -50,20 +52,24 @@ npm run dev
 ## Scripts
 
 ```bash
-npm run dev
-npm run build
-npm run lint
-npm run preview
+npm run dev       # Start the development server
+npm run build     # Build for production
+npm run lint      # Run ESLint
+npm run preview   # Preview the production build
 ```
 
-## Live Site
+## Improvements (Portfolio 2)
 
-[View live site](https://js-frameworks-ca-lloyd.netlify.app/)
+- **Cart saved in localStorage:** The cart used to disappear when the page was refreshed. It is now saved in localStorage, and falls back to an empty cart if the saved data is missing or invalid.
+- **Netlify redirect:** Added a `_redirects` file, so refreshing a product page or opening a shared link no longer shows a 404 page.
 
 ## AI Usage
 
-See AI_LOG.md for more information.
+See [ai_log.md](ai_log.md) for how I used AI in this project.
 
 ## Author
 
-Lloyd Bjelland
+**Lloyd Bjelland**
+
+- [Portfolio](https://lloydbjellandportfolio.netlify.app)
+- [GitHub](https://github.com/Bjelland14)
